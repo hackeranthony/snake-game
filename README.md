@@ -1,4 +1,4 @@
-# Project1
+# Snake Game
 
 **Garden Snake**: a Snake game in a single web page.
 
