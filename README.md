@@ -1,6 +1,6 @@
 # Snake Game
 
-**Garden Snake**: a Snake game in a single web page.
+A Snake game in a single web page. **[Play it here](https://hackeranthony.github.io/snake-game/)**
 
 ## Play
 
